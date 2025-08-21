@@ -1,0 +1,6 @@
+---- Command Log ----
+   94  cd test
+   95  touch hello.txt
+   96  cd ..
+   97  echo "---- Command Log ----" > log.txt
+   98  history | tail -5 >> log.txt

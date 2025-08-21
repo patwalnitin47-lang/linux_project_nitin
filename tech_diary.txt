@@ -1,0 +1,21 @@
+=================== My Linux Tech Diary ===================
+Name    : Nitin
+Roll No : 2415500319
+---- Favorite Commands ----
+1) ls   - list files in the current folder
+2) pwd  - show the current working directory
+3) cat  - display file contents
+4) nano - edit text files
+5) zip  - compress files into a zip
+---- Command Log ----
+   94  cd test
+   95  touch hello.txt
+   96  cd ..
+   97  echo "---- Command Log ----" > log.txt
+   98  history | tail -5 >> log.txt
+
+Quote: Keep learning, keep growing!
+
+   /\_/\  
+  ( o.o )  Stay curious!
+   > ^ <  
